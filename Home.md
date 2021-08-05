@@ -1,1 +1,3 @@
-Welcome to the my_i3config wiki!
+## my i3conf
+I'm using i3 window manager, this scripts is my i3config
+
